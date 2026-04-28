@@ -1,0 +1,73 @@
+[
+  {
+    "id": "bleeding",
+    "title": "Accident / Bleeding",
+    "icon": "Drop",
+    "description": "Stop the flow of blood and prevent shock.",
+    "steps": [
+      "Stay calm and ensure the scene is safe.",
+      "Apply direct pressure to the wound with a clean cloth or bandage.",
+      "Maintain pressure until the bleeding stops.",
+      "If blood soaks through, add more cloth on top (don't remove the first layer).",
+      "Elevate the injured area above the heart if possible.",
+      "Call emergency services if bleeding is severe or doesn't stop."
+    ]
+  },
+  {
+    "id": "burns",
+    "title": "Burns",
+    "icon": "Flame",
+    "description": "Cool the burn and protect the skin.",
+    "steps": [
+      "Remove the person from the source of the burn.",
+      "Run cool (not cold) tap water over the burn for at least 10-20 minutes.",
+      "Do not use ice, butter, or ointments on the burn.",
+      "Remove jewelry or tight clothing before the area starts to swell.",
+      "Cover the burn loosely with a sterile bandage or clean plastic wrap.",
+      "Seek medical help for large, deep, or chemical burns."
+    ]
+  },
+  {
+    "id": "choking",
+    "title": "Choking",
+    "icon": "Wind",
+    "description": "Clear the airway of an obstructed person.",
+    "steps": [
+      "Ask the person if they are choking. If they can cough, encourage them.",
+      "If they cannot breathe, cough, or speak, perform the Heimlich maneuver.",
+      "Stand behind the person and wrap your arms around their waist.",
+      "Make a fist and place it just above the navel.",
+      "Grasp your fist with your other hand and perform quick upward thrusts.",
+      "Continue until the object is forced out or the person becomes unconscious."
+    ]
+  },
+  {
+    "id": "cpr",
+    "title": "CPR / Unconscious",
+    "icon": "Heart",
+    "description": "Life-saving technique for cardiac arrest.",
+    "steps": [
+      "Check for responsiveness and breathing.",
+      "Call emergency services immediately.",
+      "Place the heel of one hand in the center of the chest.",
+      "Place the other hand on top and interlock fingers.",
+      "Push hard and fast (100-120 compressions per minute).",
+      "Allow the chest to recoil completely between compressions.",
+      "Continue until professional help arrives or an AED is ready."
+    ]
+  },
+  {
+    "id": "snake-bite",
+    "title": "Snake Bite",
+    "icon": "Zap",
+    "description": "Minimize venom spread and seek help.",
+    "steps": [
+      "Move away from the snake to avoid further bites.",
+      "Stay calm and keep the bitten limb still and below heart level.",
+      "Remove any rings, watches, or tight clothing as swelling will occur.",
+      "Clean the wound gently but do not flush it with water.",
+      "Do not try to suck out the venom or use a tourniquet.",
+      "Seek medical attention immediately; try to remember the snake's appearance."
+    ]
+  }
+]
